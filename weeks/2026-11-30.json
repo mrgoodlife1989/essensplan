@@ -1,0 +1,703 @@
+{
+ "id": "2026-11-30",
+ "label": "30. November – 6. Dezember 2026",
+ "intro": "Hauptsächlich vegetarisch, ballaststoff- und proteinreich – mit Kabeljau (Di), Hähnchen (Do) und Garnelen (Sa) für Abwechslung.",
+ "prepNote": "Mo–Do Mittag: Reste vom Kochtag am 29.11. (Toskanischer Weißbohnen-Eintopf mit Lauch, Sellerie, Tomaten & Rosmarin sowie Ofengemüse mit Süßkartoffel, Rosenkohl, Kichererbsen & Walnüssen). Am So, 6.12., werden Mexikanische Quinoa-Pfanne und Ratatouille mit Kichererbsen für die Folgewoche vorgekocht.",
+ "days": [
+  {
+   "date": "2026-11-30",
+   "lunch": {
+    "dish": "toskanischer-weissbohnen-eintopf",
+    "type": "prep"
+   },
+   "dinner": {
+    "dish": "tofu-brokkoli-soba",
+    "type": "fresh"
+   }
+  },
+  {
+   "date": "2026-12-01",
+   "lunch": {
+    "dish": "ofen-suesskartoffel-rosenkohl",
+    "type": "prep"
+   },
+   "dinner": {
+    "dish": "kabeljau-linsen-spinat",
+    "type": "fresh"
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "lunch": {
+    "dish": "toskanischer-weissbohnen-eintopf",
+    "type": "prep"
+   },
+   "dinner": {
+    "dish": "graupen-pilz-risotto",
+    "type": "fresh"
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "lunch": {
+    "dish": "ofen-suesskartoffel-rosenkohl",
+    "type": "prep"
+   },
+   "dinner": {
+    "dish": "haehnchen-fajitas",
+    "type": "fresh"
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "lunch": {
+    "dish": "hummus-bowl-ofenkarotten",
+    "type": "fresh"
+   },
+   "dinner": {
+    "dish": "vollkorn-pizza-spinat",
+    "type": "fresh"
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "lunch": {
+    "dish": "rotebete-linsen-salat",
+    "type": "fresh"
+   },
+   "dinner": {
+    "dish": "garnelen-kokos-curry",
+    "type": "fresh"
+   }
+  },
+  {
+   "date": "2026-12-06",
+   "lunch": {
+    "dish": "erbsen-minz-suppe",
+    "type": "fresh"
+   },
+   "dinner": {
+    "dish": "gefuellte-aubergine",
+    "type": "fresh",
+    "cookDay": [
+     "quinoa-schwarzbohnen-pfanne",
+     "ratatouille-kichererbsen"
+    ]
+   }
+  }
+ ],
+ "dishes": {
+  "toskanischer-weissbohnen-eintopf": {
+   "name": "Toskanischer Weißbohnen-Eintopf mit Lauch, Sellerie, Tomaten & Rosmarin",
+   "q": "tuscan white bean soup",
+   "servings": "4 Portionen (Meal Prep)",
+   "ingredients": [
+    "3 Dosen weiße Bohnen (à 240 g)",
+    "2 Stangen Lauch",
+    "2 Stangen Staudensellerie",
+    "1 Zwiebel",
+    "2 Knoblauchzehen",
+    "1 Dose gehackte Tomaten (400 g)",
+    "1 TL Rosmarin",
+    "800 ml Gemüsebrühe",
+    "2 EL Olivenöl",
+    "Salz, Pfeffer",
+    "Parmesan (optional)"
+   ],
+   "steps": "Lauch, Sellerie und Zwiebel mit Knoblauch in Olivenöl anschwitzen, Rosmarin mitrösten. Bohnen, Tomaten und Brühe zugeben und 20–25 Minuten köcheln. Abschmecken, nach Wunsch teilweise pürieren, abkühlen lassen und portioniert lagern.",
+   "img": "img/toskanischer-weissbohnen-eintopf.jpg",
+   "credit": "„Tuscan White Bean Soup with Kale and Chard“ – Leeks 'N' Bounds, CC BY-SA 2.0 (via Openverse/flickr)"
+  },
+  "tofu-brokkoli-soba": {
+   "name": "Knuspriger Tofu mit Brokkoli & Soba-Nudeln",
+   "q": "tofu soba noodles",
+   "servings": "2 Personen",
+   "ingredients": [
+    "250 g Naturtofu (fest)",
+    "150 g Soba-Nudeln (Buchweizen)",
+    "1 Brokkoli (ca. 400 g)",
+    "1 rote Paprika",
+    "2 Frühlingszwiebeln",
+    "1 Knoblauchzehe",
+    "1 Stück Ingwer (2 cm)",
+    "3 EL Sojasauce",
+    "1 EL Sesamöl",
+    "1 TL Honig",
+    "1 EL Sesam",
+    "1 EL Rapsöl"
+   ],
+   "steps": "Tofu trocken tupfen, würfeln und in Rapsöl rundum knusprig braten. Soba-Nudeln nach Packung kochen, in den letzten 3 Minuten die Brokkoliröschen mitgaren, abgießen. Paprika in Streifen, Knoblauch und Ingwer fein gehackt kurz in der Tofupfanne anbraten. Sojasauce, Sesamöl und Honig verrühren, alles mit Nudeln und Brokkoli vermengen und mit Frühlingszwiebeln und Sesam bestreuen.",
+   "img": "img/tofu-brokkoli-soba.jpg",
+   "credit": "„Dinner“ – Ben Chun, CC BY-SA 2.0 (via Openverse/flickr)"
+  },
+  "ofen-suesskartoffel-rosenkohl": {
+   "name": "Ofengemüse mit Süßkartoffel, Rosenkohl, Kichererbsen & Walnüssen",
+   "q": "roasted sweet potato brussels sprouts",
+   "servings": "4 Portionen (Meal Prep)",
+   "ingredients": [
+    "2 Dosen Kichererbsen (à 240 g)",
+    "600 g Süßkartoffel",
+    "400 g Rosenkohl (halbiert)",
+    "1 rote Zwiebel",
+    "3 EL Olivenöl",
+    "1 TL Thymian",
+    "40 g Walnüsse",
+    "Salz, Pfeffer"
+   ],
+   "steps": "Süßkartoffel, Rosenkohl und Zwiebel mit Kichererbsen, Öl, Thymian, Salz und Pfeffer aufs Blech geben. Bei 200°C Umluft 30–35 Minuten rösten, Walnüsse in den letzten 5–8 Minuten mitrösten. Abkühlen lassen und portioniert lagern.",
+   "img": "img/ofen-suesskartoffel-rosenkohl.jpg",
+   "credit": "„Roasted Brussels Sprouts“ – Rusty Clark ~ 100K Photos, CC BY 2.0 (via Openverse/flickr)"
+  },
+  "kabeljau-linsen-spinat": {
+   "name": "Gebratener Kabeljau auf Beluga-Linsen mit Spinat",
+   "q": "cod fillet lentils",
+   "servings": "2 Personen",
+   "ingredients": [
+    "2 Kabeljaufilets (à ca. 150 g)",
+    "150 g Beluga-Linsen",
+    "1 Karotte",
+    "1 Schalotte",
+    "150 g Blattspinat",
+    "1 Zitrone",
+    "1 TL Senf",
+    "2 EL Olivenöl",
+    "Salz, Pfeffer"
+   ],
+   "steps": "Linsen in reichlich Wasser 20–25 Minuten bissfest kochen und abgießen. Karotte und Schalotte fein würfeln, in 1 EL Öl andünsten, Linsen untermischen und mit Senf, etwas Zitronensaft, Salz und Pfeffer abschmecken. Kabeljau salzen und im restlichen Öl pro Seite 3–4 Minuten braten. Spinat in der Fischpfanne zusammenfallen lassen und alles mit Zitronenspalten servieren.",
+   "img": "img/kabeljau-linsen-spinat.jpg",
+   "credit": "„Halibut on lentils with chard“ – sporkist, CC BY 2.0 (via Openverse/flickr)"
+  },
+  "graupen-pilz-risotto": {
+   "name": "Graupen-Pilz-Risotto mit Erbsen & Parmesan",
+   "q": "barley mushroom risotto",
+   "servings": "2 Personen",
+   "ingredients": [
+    "150 g Perlgraupen",
+    "300 g Champignons",
+    "1 Zwiebel",
+    "1 Knoblauchzehe",
+    "150 g Erbsen (TK)",
+    "750 ml Gemüsebrühe",
+    "40 g Parmesan",
+    "2 EL Kürbiskerne",
+    "1 EL Olivenöl",
+    "Petersilie",
+    "Salz, Pfeffer"
+   ],
+   "steps": "Zwiebel und Knoblauch würfeln und in Olivenöl glasig dünsten, Graupen kurz mitrösten. Nach und nach heiße Brühe angießen und unter gelegentlichem Rühren ca. 30 Minuten garen. Champignons in Scheiben schneiden, separat kräftig anbraten und mit den Erbsen in den letzten 5 Minuten unterheben. Parmesan einrühren, abschmecken und mit gerösteten Kürbiskernen und Petersilie servieren.",
+   "img": "img/graupen-pilz-risotto.jpg",
+   "credit": "„barley 'risotto'“ – stu_spivack, CC BY-SA 2.0 (via Openverse/flickr)"
+  },
+  "haehnchen-fajitas": {
+   "name": "Hähnchen-Fajitas mit Kidneybohnen & Joghurt-Dip",
+   "q": "chicken fajitas",
+   "servings": "2 Personen",
+   "ingredients": [
+    "300 g Hähnchenbrust",
+    "4 Vollkorn-Tortillas",
+    "2 Paprika",
+    "1 rote Zwiebel",
+    "1 Dose Kidneybohnen (240 g Abtropfgewicht)",
+    "100 g griechischer Joghurt",
+    "1 Limette",
+    "1 TL Paprikapulver",
+    "1 TL Kreuzkümmel",
+    "1 EL Olivenöl",
+    "Koriander",
+    "Salz"
+   ],
+   "steps": "Hähnchen in Streifen schneiden, mit Paprikapulver, Kreuzkümmel, Salz und etwas Limettensaft marinieren. In Olivenöl scharf anbraten, dann Paprika- und Zwiebelstreifen 5 Minuten mitbraten. Kidneybohnen abspülen und kurz mit erwärmen. Tortillas in einer trockenen Pfanne erwärmen, füllen und mit Joghurt, Limette und Koriander servieren.",
+   "img": "img/haehnchen-fajitas.jpg",
+   "credit": "„Chicken Fajitas“ – Denis Dervisevic, CC BY 2.0 (via Openverse/flickr)"
+  },
+  "hummus-bowl-ofenkarotten": {
+   "name": "Hummus-Bowl mit Ofenkarotten, Ei & Vollkorn-Fladenbrot",
+   "q": "hummus roasted carrots",
+   "servings": "2 Personen",
+   "ingredients": [
+    "1 Dose Kichererbsen (240 g Abtropfgewicht)",
+    "2 EL Tahini",
+    "1 Zitrone",
+    "1 Knoblauchzehe",
+    "4 Karotten",
+    "1 TL Kreuzkümmel",
+    "2 Eier",
+    "2 kleine Vollkorn-Fladenbrote",
+    "1/2 Gurke",
+    "1 EL Olivenöl",
+    "Salz"
+   ],
+   "steps": "Karotten längs halbieren, mit Olivenöl, Kreuzkümmel und Salz bei 200 °C ca. 25 Minuten rösten. Kichererbsen mit Tahini, Zitronensaft, Knoblauch, Salz und etwas kaltem Wasser cremig pürieren. Eier 7 Minuten kochen und halbieren. Hummus in Schalen streichen, mit Karotten, Gurke und Ei belegen und mit warmem Fladenbrot servieren.",
+   "img": "img/hummus-bowl-ofenkarotten.jpg",
+   "credit": "„Falafel and Roasted Carrot Hummus with lemon yoghurt and Khobez bread, No 1 Lounge Heathrow“ – Haydn Blackey, CC BY-SA 2.0 (via Openverse/flickr)"
+  },
+  "vollkorn-pizza-spinat": {
+   "name": "Vollkorn-Pizza mit Spinat, Pilzen & Mozzarella",
+   "q": "spinach pizza",
+   "servings": "2 Personen",
+   "ingredients": [
+    "250 g Vollkorn-Weizenmehl",
+    "1/2 Würfel frische Hefe (21 g)",
+    "150 ml lauwarmes Wasser",
+    "150 g passierte Tomaten",
+    "125 g Mozzarella",
+    "200 g Champignons",
+    "100 g Blattspinat",
+    "1/2 rote Zwiebel",
+    "2 EL Olivenöl",
+    "1 TL Oregano",
+    "Salz"
+   ],
+   "steps": "Hefe im Wasser auflösen, mit Mehl, 1 EL Öl und 1 TL Salz verkneten und 45 Minuten gehen lassen. Teig dünn auf ein Blech ausrollen, mit gewürzten passierten Tomaten bestreichen. Spinat, Pilzscheiben, Zwiebelringe und zerzupften Mozzarella verteilen und mit Oregano bestreuen. Bei 240 °C ca. 12–15 Minuten knusprig backen und mit restlichem Öl beträufeln.",
+   "img": "img/vollkorn-pizza-spinat.jpg",
+   "credit": "„Spinach Pizza @ Lombardi's Pizza“ – mcmurrak, CC BY 2.0 (via Openverse/flickr)"
+  },
+  "rotebete-linsen-salat": {
+   "name": "Rote-Bete-Linsen-Salat mit Ziegenfrischkäse & Walnüssen",
+   "q": "beet lentil salad",
+   "servings": "2 Personen",
+   "ingredients": [
+    "150 g Beluga-Linsen",
+    "250 g Rote Bete (vorgegart)",
+    "60 g Ziegenfrischkäse",
+    "30 g Walnüsse",
+    "50 g Rucola",
+    "1 EL Balsamico",
+    "2 EL Olivenöl",
+    "1 TL Honig",
+    "Salz, Pfeffer"
+   ],
+   "steps": "Linsen ca. 20–25 Minuten bissfest kochen, abgießen und lauwarm abkühlen lassen. Rote Bete in Spalten schneiden, Walnüsse in einer trockenen Pfanne rösten. Balsamico, Öl, Honig, Salz und Pfeffer zu einem Dressing verrühren und mit den Linsen mischen. Mit Rucola und Rote Bete anrichten und Ziegenfrischkäse und Walnüsse darüber geben.",
+   "img": "img/rotebete-linsen-salat.jpg",
+   "credit": "„beet & lentil salad“ – jules:stonesoup, CC BY 2.0 (via Openverse/flickr)"
+  },
+  "garnelen-kokos-curry": {
+   "name": "Garnelen-Kokos-Curry mit Gemüse & Vollkornreis",
+   "q": "prawn curry coconut",
+   "servings": "2 Personen",
+   "ingredients": [
+    "250 g Garnelen (TK, geschält)",
+    "120 g Vollkornreis",
+    "1 Dose Kokosmilch light (400 ml)",
+    "1 EL rote Currypaste",
+    "1 Paprika",
+    "1 Zucchini",
+    "100 g Zuckerschoten",
+    "1 Stück Ingwer (2 cm)",
+    "1 Knoblauchzehe",
+    "1 Limette",
+    "1 EL Sojasauce",
+    "1 EL Rapsöl",
+    "Koriander"
+   ],
+   "steps": "Vollkornreis nach Packung ca. 35 Minuten garen. Ingwer und Knoblauch hacken, mit der Currypaste in Öl anrösten, dann mit Kokosmilch ablöschen. Paprika und Zucchini würfeln und 8 Minuten im Curry köcheln, Zuckerschoten und aufgetaute Garnelen für die letzten 4 Minuten zugeben. Mit Sojasauce und Limettensaft abschmecken und mit Reis und Koriander servieren.",
+   "img": "img/garnelen-kokos-curry.jpg",
+   "credit": "„Goan prawn curry“ – rovingI, CC BY 2.0 (via Openverse/flickr)"
+  },
+  "erbsen-minz-suppe": {
+   "name": "Erbsen-Minz-Suppe mit Feta & Kürbiskernen",
+   "q": "pea mint soup",
+   "servings": "2 Personen",
+   "ingredients": [
+    "400 g Erbsen (TK)",
+    "1 Zwiebel",
+    "1 Kartoffel (ca. 150 g)",
+    "600 ml Gemüsebrühe",
+    "1/2 Bund Minze",
+    "100 g Naturjoghurt",
+    "60 g Feta",
+    "2 EL Kürbiskerne",
+    "2 Scheiben Vollkornbrot",
+    "1 EL Olivenöl",
+    "Salz, Pfeffer"
+   ],
+   "steps": "Zwiebel und Kartoffel würfeln und in Olivenöl andünsten. Mit Brühe aufgießen und 12 Minuten köcheln, dann Erbsen zugeben und 4 Minuten weiter garen. Minzblätter zugeben, fein pürieren und mit Salz und Pfeffer abschmecken. Mit einem Klecks Joghurt, zerbröseltem Feta und Kürbiskernen anrichten und Vollkornbrot dazu reichen.",
+   "img": "img/erbsen-minz-suppe.jpg",
+   "credit": "„Chilled pea soup with mint, cucumber and roasted red pepper.“ – randomduck, CC BY-SA 2.0 (via Openverse/flickr)"
+  },
+  "gefuellte-aubergine": {
+   "name": "Gefüllte Auberginen mit Kichererbsen, Tomaten & Tahini-Joghurt",
+   "q": "stuffed eggplant",
+   "servings": "2 Personen",
+   "ingredients": [
+    "2 Auberginen",
+    "1 Dose Kichererbsen (240 g Abtropfgewicht)",
+    "1 Zwiebel",
+    "1 Knoblauchzehe",
+    "200 g Cherrytomaten",
+    "1 TL Kreuzkümmel",
+    "1 TL Paprikapulver",
+    "150 g griechischer Joghurt",
+    "1 EL Tahini",
+    "2 EL Pinienkerne",
+    "2 EL Olivenöl",
+    "Petersilie",
+    "Salz"
+   ],
+   "steps": "Auberginen längs halbieren, Fruchtfleisch kreuzweise einschneiden, mit 1 EL Öl bestreichen und bei 200 °C 25 Minuten vorbacken. Zwiebel und Knoblauch würfeln, im restlichen Öl andünsten, Kichererbsen, halbierte Tomaten und Gewürze 5 Minuten mitbraten. Ausgelöstes Auberginenfleisch untermischen, zurück in die Schalen füllen und weitere 10 Minuten backen. Joghurt mit Tahini und Salz verrühren und mit Pinienkernen und Petersilie darüber geben.",
+   "img": "img/gefuellte-aubergine.jpg",
+   "credit": "„Millet&tofu stuffed eggplant / Berenjena rellena de mijo y tofu“ – Lablascovegmenu, CC BY 2.0 (via Openverse/flickr)"
+  },
+  "quinoa-schwarzbohnen-pfanne": {
+   "name": "Mexikanische Quinoa-Pfanne mit schwarzen Bohnen & Mais",
+   "q": "quinoa black bean",
+   "servings": "4 Portionen (Meal Prep für Mo–Do mittags der Folgewoche)",
+   "ingredients": [
+    "300 g Quinoa",
+    "2 Dosen schwarze Bohnen (à 240 g Abtropfgewicht)",
+    "300 g Mais (Dose oder TK)",
+    "2 Paprika",
+    "1 Zwiebel",
+    "2 Knoblauchzehen",
+    "1 Dose gehackte Tomaten (400 g)",
+    "500 ml Gemüsebrühe",
+    "2 TL Kreuzkümmel",
+    "2 TL geräuchertes Paprikapulver",
+    "1 Limette",
+    "2 EL Olivenöl",
+    "Koriander",
+    "Salz"
+   ],
+   "steps": "Zwiebel, Knoblauch und Paprika würfeln und in Olivenöl 5 Minuten anbraten, Gewürze kurz mitrösten. Gewaschene Quinoa, Tomaten und Brühe zugeben und zugedeckt ca. 18 Minuten köcheln, bis die Flüssigkeit aufgenommen ist. Abgespülte Bohnen und Mais unterheben und 5 Minuten mitziehen lassen. Mit Limettensaft, Salz und Koriander abschmecken, in 4 Dosen abfüllen und im Kühlschrank lagern (hält 4 Tage).",
+   "img": "img/quinoa-schwarzbohnen-pfanne.jpg",
+   "credit": "„Quinoa, Black Bean, and Mango Salad“ – tomatoes and friends, CC BY 2.0 (via Openverse/flickr)"
+  },
+  "ratatouille-kichererbsen": {
+   "name": "Ratatouille mit Kichererbsen & Vollkorn-Couscous",
+   "q": "ratatouille",
+   "servings": "4 Portionen (Meal Prep für Mo–Do mittags der Folgewoche)",
+   "ingredients": [
+    "1 Aubergine",
+    "2 Zucchini",
+    "2 Paprika",
+    "1 Zwiebel",
+    "3 Knoblauchzehen",
+    "2 Dosen Kichererbsen (à 240 g Abtropfgewicht)",
+    "2 Dosen gehackte Tomaten (à 400 g)",
+    "250 g Vollkorn-Couscous",
+    "2 TL Kräuter der Provence",
+    "3 EL Olivenöl",
+    "100 g Feta (zum Servieren)",
+    "Salz, Pfeffer"
+   ],
+   "steps": "Aubergine, Zucchini, Paprika und Zwiebel in mundgerechte Würfel schneiden und portionsweise in Olivenöl anbraten. Knoblauch, Tomaten, Kräuter und Kichererbsen zugeben und 25 Minuten sanft köcheln lassen, abschmecken. Couscous mit gleicher Menge kochendem Salzwasser übergießen, 5 Minuten quellen lassen und auflockern. Getrennt in 4 Dosen portionieren; beim Aufwärmen Feta darüber bröseln.",
+   "img": "img/ratatouille-kichererbsen.jpg",
+   "credit": "„DSC_6241“ – yoppy, CC BY 2.0 (via Openverse/flickr)"
+  }
+ },
+ "shopping": [
+  {
+   "cat": "Obst & Gemüse",
+   "items": [
+    {
+     "name": "Brokkoli",
+     "qty": "1 Stück (ca. 400 g)"
+    },
+    {
+     "name": "Paprika",
+     "qty": "8 Stück"
+    },
+    {
+     "name": "Zucchini",
+     "qty": "3 Stück"
+    },
+    {
+     "name": "Auberginen",
+     "qty": "3 Stück"
+    },
+    {
+     "name": "Karotten",
+     "qty": "5 Stück"
+    },
+    {
+     "name": "Zwiebeln",
+     "qty": "5 Stück"
+    },
+    {
+     "name": "Rote Zwiebeln",
+     "qty": "2 Stück"
+    },
+    {
+     "name": "Schalotte",
+     "qty": "1 Stück"
+    },
+    {
+     "name": "Knoblauch",
+     "qty": "1 Knolle (ca. 10 Zehen)"
+    },
+    {
+     "name": "Ingwer",
+     "qty": "1 Stück (ca. 4 cm)"
+    },
+    {
+     "name": "Frühlingszwiebeln",
+     "qty": "1 Bund"
+    },
+    {
+     "name": "Champignons",
+     "qty": "500 g"
+    },
+    {
+     "name": "Blattspinat",
+     "qty": "250 g"
+    },
+    {
+     "name": "Cherrytomaten",
+     "qty": "200 g"
+    },
+    {
+     "name": "Gurke",
+     "qty": "1 Stück"
+    },
+    {
+     "name": "Rote Bete (vorgegart)",
+     "qty": "250 g"
+    },
+    {
+     "name": "Rucola",
+     "qty": "50 g"
+    },
+    {
+     "name": "Zuckerschoten",
+     "qty": "100 g"
+    },
+    {
+     "name": "Kartoffel",
+     "qty": "1 Stück (ca. 150 g)"
+    },
+    {
+     "name": "Zitronen",
+     "qty": "2 Stück"
+    },
+    {
+     "name": "Limetten",
+     "qty": "3 Stück"
+    },
+    {
+     "name": "Erbsen (TK)",
+     "qty": "550 g"
+    },
+    {
+     "name": "Mais (Dose oder TK)",
+     "qty": "300 g"
+    },
+    {
+     "name": "Petersilie",
+     "qty": "1 Bund"
+    },
+    {
+     "name": "Minze",
+     "qty": "1 Bund"
+    },
+    {
+     "name": "Koriander",
+     "qty": "2 Bund"
+    }
+   ]
+  },
+  {
+   "cat": "Milchprodukte",
+   "items": [
+    {
+     "name": "Griechischer Joghurt",
+     "qty": "250 g"
+    },
+    {
+     "name": "Naturjoghurt",
+     "qty": "100 g"
+    },
+    {
+     "name": "Feta",
+     "qty": "160 g"
+    },
+    {
+     "name": "Mozzarella",
+     "qty": "125 g"
+    },
+    {
+     "name": "Ziegenfrischkäse",
+     "qty": "60 g"
+    },
+    {
+     "name": "Parmesan",
+     "qty": "40 g"
+    },
+    {
+     "name": "Eier",
+     "qty": "2 Stück"
+    }
+   ]
+  },
+  {
+   "cat": "Trockenwaren & Grundnahrungsmittel",
+   "items": [
+    {
+     "name": "Naturtofu (fest)",
+     "qty": "250 g"
+    },
+    {
+     "name": "Soba-Nudeln",
+     "qty": "150 g"
+    },
+    {
+     "name": "Beluga-Linsen",
+     "qty": "300 g"
+    },
+    {
+     "name": "Perlgraupen",
+     "qty": "150 g"
+    },
+    {
+     "name": "Quinoa",
+     "qty": "300 g"
+    },
+    {
+     "name": "Vollkornreis",
+     "qty": "120 g"
+    },
+    {
+     "name": "Vollkorn-Couscous",
+     "qty": "250 g"
+    },
+    {
+     "name": "Vollkorn-Weizenmehl",
+     "qty": "250 g"
+    },
+    {
+     "name": "Vollkorn-Tortillas",
+     "qty": "4 Stück"
+    },
+    {
+     "name": "Vollkorn-Fladenbrote (klein)",
+     "qty": "2 Stück"
+    },
+    {
+     "name": "Vollkornbrot",
+     "qty": "2 Scheiben"
+    },
+    {
+     "name": "Kichererbsen (Dose, 240 g Abtropfgewicht)",
+     "qty": "4 Dosen"
+    },
+    {
+     "name": "Schwarze Bohnen (Dose, 240 g Abtropfgewicht)",
+     "qty": "2 Dosen"
+    },
+    {
+     "name": "Kidneybohnen (Dose, 240 g Abtropfgewicht)",
+     "qty": "1 Dose"
+    },
+    {
+     "name": "Gehackte Tomaten (Dose, 400 g)",
+     "qty": "3 Dosen"
+    },
+    {
+     "name": "Passierte Tomaten",
+     "qty": "150 g"
+    },
+    {
+     "name": "Kokosmilch light",
+     "qty": "1 Dose (400 ml)"
+    },
+    {
+     "name": "Gemüsebrühe",
+     "qty": "ca. 1,9 l"
+    },
+    {
+     "name": "Tahini",
+     "qty": "3 EL"
+    },
+    {
+     "name": "Kürbiskerne",
+     "qty": "40 g"
+    },
+    {
+     "name": "Walnüsse",
+     "qty": "30 g"
+    },
+    {
+     "name": "Pinienkerne",
+     "qty": "20 g"
+    },
+    {
+     "name": "Sesam",
+     "qty": "1 EL"
+    }
+   ]
+  },
+  {
+   "cat": "Fleisch & Fisch",
+   "items": [
+    {
+     "name": "Kabeljaufilets",
+     "qty": "2 Stück (ca. 300 g)"
+    },
+    {
+     "name": "Hähnchenbrust",
+     "qty": "300 g"
+    },
+    {
+     "name": "Garnelen (TK, geschält)",
+     "qty": "250 g"
+    }
+   ]
+  },
+  {
+   "cat": "Sonstiges",
+   "items": [
+    {
+     "name": "Frische Hefe",
+     "qty": "1/2 Würfel"
+    },
+    {
+     "name": "Rote Currypaste",
+     "qty": "1 EL"
+    },
+    {
+     "name": "Sojasauce",
+     "qty": "4 EL"
+    },
+    {
+     "name": "Sesamöl",
+     "qty": "1 EL"
+    },
+    {
+     "name": "Honig",
+     "qty": "2 TL"
+    },
+    {
+     "name": "Senf",
+     "qty": "1 TL"
+    },
+    {
+     "name": "Balsamico",
+     "qty": "1 EL"
+    },
+    {
+     "name": "Olivenöl",
+     "qty": "ca. 15 EL"
+    },
+    {
+     "name": "Rapsöl",
+     "qty": "2 EL"
+    },
+    {
+     "name": "Kreuzkümmel",
+     "qty": "5 TL"
+    },
+    {
+     "name": "Paprikapulver (edelsüß & geräuchert)",
+     "qty": "4 TL"
+    },
+    {
+     "name": "Oregano",
+     "qty": "1 TL"
+    },
+    {
+     "name": "Kräuter der Provence",
+     "qty": "2 TL"
+    }
+   ]
+  }
+ ]
+}
