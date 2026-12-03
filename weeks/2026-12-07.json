@@ -1,0 +1,750 @@
+{
+ "id": "2026-12-07",
+ "label": "7.–13. Dezember 2026",
+ "intro": "Hauptsächlich vegetarisch, ballaststoff- und proteinreich – mit Lachs (Di), Hähnchen (Do) und Miesmuscheln (Sa) für Abwechslung.",
+ "prepNote": "Mo–Do Mittag: Reste vom Kochtag am 6.12. (Mexikanische Quinoa-Pfanne mit schwarzen Bohnen & Mais sowie Ratatouille mit Kichererbsen & Vollkorn-Couscous). Am So, 13.12., werden Chana Masala mit Spinat & Vollkornreis und Mujaddara (Linsen-Reis mit Röstzwiebeln) für die Folgewoche vorgekocht.",
+ "days": [
+  {
+   "date": "2026-12-07",
+   "lunch": {
+    "dish": "quinoa-schwarzbohnen-pfanne",
+    "type": "prep"
+   },
+   "dinner": {
+    "dish": "gruenkohl-spaghetti",
+    "type": "fresh"
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "lunch": {
+    "dish": "ratatouille-kichererbsen",
+    "type": "prep"
+   },
+   "dinner": {
+    "dish": "ofenlachs-brokkoli-kartoffeln",
+    "type": "fresh"
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "lunch": {
+    "dish": "quinoa-schwarzbohnen-pfanne",
+    "type": "prep"
+   },
+   "dinner": {
+    "dish": "pad-thai-tofu",
+    "type": "fresh"
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "lunch": {
+    "dish": "ratatouille-kichererbsen",
+    "type": "prep"
+   },
+   "dinner": {
+    "dish": "haehnchen-souvlaki",
+    "type": "fresh"
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "lunch": {
+    "dish": "minestrone",
+    "type": "fresh"
+   },
+   "dinner": {
+    "dish": "linsen-shepherds-pie",
+    "type": "fresh"
+   }
+  },
+  {
+   "date": "2026-12-12",
+   "lunch": {
+    "dish": "spinat-quiche",
+    "type": "fresh"
+   },
+   "dinner": {
+    "dish": "miesmuscheln-tomate",
+    "type": "fresh"
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "lunch": {
+    "dish": "buddha-bowl-tempeh",
+    "type": "fresh"
+   },
+   "dinner": {
+    "dish": "pilz-stroganoff",
+    "type": "fresh",
+    "cookDay": [
+     "chana-masala",
+     "mujaddara"
+    ]
+   }
+  }
+ ],
+ "dishes": {
+  "quinoa-schwarzbohnen-pfanne": {
+   "name": "Mexikanische Quinoa-Pfanne mit schwarzen Bohnen & Mais",
+   "q": "quinoa black bean",
+   "servings": "4 Portionen · am So, 6.12., gekocht",
+   "ingredients": [
+    "300 g Quinoa",
+    "2 Dosen schwarze Bohnen (à 240 g Abtropfgewicht)",
+    "300 g Mais (Dose oder TK)",
+    "2 Paprika",
+    "1 Zwiebel",
+    "2 Knoblauchzehen",
+    "1 Dose gehackte Tomaten (400 g)",
+    "500 ml Gemüsebrühe",
+    "2 TL Kreuzkümmel",
+    "2 TL geräuchertes Paprikapulver",
+    "1 Limette",
+    "2 EL Olivenöl",
+    "Koriander",
+    "Salz"
+   ],
+   "steps": "Zwiebel, Knoblauch und Paprika würfeln und in Olivenöl 5 Minuten anbraten, Gewürze kurz mitrösten. Gewaschene Quinoa, Tomaten und Brühe zugeben und zugedeckt ca. 18 Minuten köcheln, bis die Flüssigkeit aufgenommen ist. Abgespülte Bohnen und Mais unterheben und 5 Minuten mitziehen lassen. Mit Limettensaft, Salz und Koriander abschmecken, in 4 Dosen abfüllen und im Kühlschrank lagern (hält 4 Tage).",
+   "img": "img/quinoa-schwarzbohnen-pfanne.jpg",
+   "credit": "„Quinoa, Black Bean, and Mango Salad“ – tomatoes and friends, CC BY 2.0 (via Openverse/flickr)"
+  },
+  "gruenkohl-spaghetti": {
+   "name": "Vollkornspaghetti mit Grünkohl, weißen Bohnen, getrockneten Tomaten & Walnüssen",
+   "q": "kale pasta",
+   "servings": "2 Personen",
+   "ingredients": [
+    "200 g Vollkornspaghetti",
+    "250 g Grünkohl (gezupft)",
+    "1 Dose weiße Bohnen (240 g Abtropfgewicht)",
+    "40 g getrocknete Tomaten (in Öl)",
+    "40 g Walnüsse",
+    "2 Knoblauchzehen",
+    "30 g Parmesan",
+    "½ Zitrone",
+    "2 EL Olivenöl",
+    "1 Prise Chiliflocken",
+    "Salz, Pfeffer"
+   ],
+   "steps": "Spaghetti in Salzwasser bissfest kochen, dabei eine Tasse Kochwasser auffangen. Knoblauch in Scheiben und gehackte getrocknete Tomaten in Olivenöl anschwitzen, Grünkohl zugeben und mit etwas Nudelwasser 5–6 Minuten zusammenfallen lassen. Abgespülte Bohnen und Chiliflocken unterheben und kurz erwärmen. Nudeln untermischen, mit Zitronensaft, Salz und Pfeffer abschmecken und mit gerösteten Walnüssen und Parmesan servieren.",
+   "img": "img/gruenkohl-spaghetti.jpg",
+   "credit": "„Bella Vegsaugage & Kale Pasta“ – Vegan Feast Catering, CC BY 2.0 (via Openverse/flickr)"
+  },
+  "ratatouille-kichererbsen": {
+   "name": "Ratatouille mit Kichererbsen & Vollkorn-Couscous",
+   "q": "ratatouille",
+   "servings": "4 Portionen · am So, 6.12., gekocht",
+   "ingredients": [
+    "1 Aubergine",
+    "2 Zucchini",
+    "2 Paprika",
+    "1 Zwiebel",
+    "3 Knoblauchzehen",
+    "2 Dosen Kichererbsen (à 240 g Abtropfgewicht)",
+    "2 Dosen gehackte Tomaten (à 400 g)",
+    "250 g Vollkorn-Couscous",
+    "2 TL Kräuter der Provence",
+    "3 EL Olivenöl",
+    "100 g Feta (zum Servieren)",
+    "Salz, Pfeffer"
+   ],
+   "steps": "Aubergine, Zucchini, Paprika und Zwiebel in mundgerechte Würfel schneiden und portionsweise in Olivenöl anbraten. Knoblauch, Tomaten, Kräuter und Kichererbsen zugeben und 25 Minuten sanft köcheln lassen, abschmecken. Couscous mit gleicher Menge kochendem Salzwasser übergießen, 5 Minuten quellen lassen und auflockern. Getrennt in 4 Dosen portionieren; beim Aufwärmen Feta darüber bröseln.",
+   "img": "img/ratatouille-kichererbsen.jpg",
+   "credit": "„DSC_6241“ – yoppy, CC BY 2.0 (via Openverse/flickr)"
+  },
+  "ofenlachs-brokkoli-kartoffeln": {
+   "name": "Ofenlachs mit Brokkoli, Kartoffeln & Kräuterquark",
+   "q": "salmon broccoli",
+   "servings": "2 Personen",
+   "ingredients": [
+    "2 Lachsfilets (à ca. 125 g)",
+    "500 g Kartoffeln (festkochend)",
+    "1 Brokkoli (ca. 400 g)",
+    "250 g Magerquark",
+    "1 Bund Schnittlauch",
+    "½ Zitrone",
+    "2 EL Olivenöl",
+    "Salz, Pfeffer"
+   ],
+   "steps": "Ofen auf 200 °C vorheizen, Kartoffeln vierteln, mit 1 EL Olivenöl und Salz mischen und 20 Minuten backen. Brokkoliröschen und Lachs mit aufs Blech geben, mit restlichem Öl, Salz, Pfeffer und etwas Zitronensaft beträufeln und weitere 12–15 Minuten garen. Quark mit Schnittlauch, einem Schuss Wasser, Zitronenabrieb, Salz und Pfeffer cremig rühren. Alles zusammen anrichten.",
+   "img": "img/ofenlachs-brokkoli-kartoffeln.jpg",
+   "credit": "„Grilled salmon fillet served with sautéed vegetables, including sliced bell peppers, carrots, and broccoli, accompanied by a slice of lime and a small white pitcher.“ – Muhammad Yeasin, CC0 1.0 (via Openverse/wordpress)"
+  },
+  "pad-thai-tofu": {
+   "name": "Pad Thai mit Tofu, Ei, Erdnüssen & Vollkorn-Reisnudeln",
+   "q": "tofu pad thai",
+   "servings": "2 Personen",
+   "ingredients": [
+    "150 g Vollkorn-Reisnudeln (breit)",
+    "200 g Naturtofu (fest)",
+    "2 Eier",
+    "150 g Mungobohnensprossen",
+    "1 Karotte",
+    "3 Frühlingszwiebeln",
+    "30 g geröstete Erdnüsse",
+    "2 EL Sojasauce",
+    "1 TL Ahornsirup",
+    "1 Limette",
+    "1 EL Rapsöl",
+    "½ Bund Koriander"
+   ],
+   "steps": "Reisnudeln nach Packungsangabe in heißem Wasser einweichen und abtropfen lassen. Tofu würfeln und in Rapsöl knusprig braten, Karottenstifte und Frühlingszwiebeln kurz mitbraten. Alles an den Rand schieben, Eier in die Pfanne schlagen und stocken lassen. Nudeln, Sojasauce, Ahornsirup und Limettensaft zugeben und durchschwenken, zum Schluss Sprossen unterheben. Mit gehackten Erdnüssen, Koriander und Limettenspalten servieren.",
+   "img": "img/pad-thai-tofu.jpg",
+   "credit": "„tofu pad thai“ – Stacy Spensley, CC BY 2.0 (via Openverse/flickr)"
+  },
+  "haehnchen-souvlaki": {
+   "name": "Hähnchen-Souvlaki mit Bulgur, Tomaten-Gurken-Salat & Tzatziki",
+   "q": "chicken souvlaki",
+   "servings": "2 Personen",
+   "ingredients": [
+    "300 g Hähnchenbrust",
+    "120 g Bulgur (Vollkorn)",
+    "200 g griechischer Joghurt",
+    "1 Gurke",
+    "2 Tomaten",
+    "1 rote Zwiebel",
+    "1 Zitrone",
+    "1 Knoblauchzehe",
+    "1 TL Oregano",
+    "2 EL Olivenöl",
+    "4 Holzspieße",
+    "Salz, Pfeffer"
+   ],
+   "steps": "Hähnchen würfeln, mit Olivenöl, Oregano, Zitronensaft, Salz und Pfeffer 15 Minuten marinieren und auf Spieße stecken. Bulgur mit der doppelten Menge kochendem Salzwasser übergießen und 10 Minuten quellen lassen. Für das Tzatziki die Hälfte der Gurke raspeln, ausdrücken und mit Joghurt, Knoblauch und Salz verrühren; restliche Gurke, Tomaten und Zwiebel zu einem Salat schneiden. Spieße in einer Grillpfanne rundum 8–10 Minuten braten und mit Bulgur, Salat und Tzatziki servieren.",
+   "img": "img/haehnchen-souvlaki.jpg",
+   "credit": "„Chicken Souvlaki“ – Kullez, CC BY 2.0 (via Openverse/flickr)"
+  },
+  "minestrone": {
+   "name": "Minestrone mit Borlotti-Bohnen & Vollkorn-Suppennudeln",
+   "q": "minestrone soup",
+   "servings": "2 Personen",
+   "ingredients": [
+    "1 Zwiebel",
+    "2 Karotten",
+    "2 Stangen Staudensellerie",
+    "1 Zucchini",
+    "1 Dose gehackte Tomaten (400 g)",
+    "1 Dose Borlotti-Bohnen (240 g Abtropfgewicht)",
+    "80 g Vollkorn-Suppennudeln",
+    "750 ml Gemüsebrühe",
+    "1 TL italienische Kräuter",
+    "2 EL Olivenöl",
+    "30 g Parmesan",
+    "Salz, Pfeffer"
+   ],
+   "steps": "Zwiebel, Karotten, Sellerie und Zucchini klein würfeln und in Olivenöl 5 Minuten anschwitzen. Tomaten, Brühe und Kräuter zugeben und 15 Minuten köcheln lassen. Nudeln und abgespülte Bohnen hinzufügen und weitere 8–10 Minuten garen, bis die Nudeln weich sind. Mit Salz und Pfeffer abschmecken und mit frisch geriebenem Parmesan servieren.",
+   "img": "img/minestrone.jpg",
+   "credit": "„minestrone soup“ – superturtle, CC BY 2.0 (via Openverse/flickr)"
+  },
+  "linsen-shepherds-pie": {
+   "name": "Linsen-Shepherd’s-Pie mit Süßkartoffel-Püree",
+   "q": "lentil shepherds pie",
+   "servings": "2 Personen",
+   "ingredients": [
+    "150 g braune Berglinsen",
+    "1 Zwiebel",
+    "2 Karotten",
+    "2 Stangen Staudensellerie",
+    "100 g Erbsen (TK)",
+    "1 EL Tomatenmark",
+    "400 ml Gemüsebrühe",
+    "1 TL getrockneter Thymian",
+    "600 g Süßkartoffeln",
+    "50 ml Milch",
+    "40 g Bergkäse (gerieben)",
+    "1 EL Olivenöl",
+    "Salz, Pfeffer"
+   ],
+   "steps": "Zwiebel, Karotten und Sellerie würfeln, in Olivenöl anschwitzen, Tomatenmark kurz mitrösten. Linsen, Brühe und Thymian zugeben und ca. 25 Minuten köcheln, bis die Linsen weich sind; Erbsen unterrühren und abschmecken. Inzwischen Süßkartoffeln schälen, würfeln, 15 Minuten kochen und mit Milch, Salz und Pfeffer zu Püree stampfen. Linsen in eine Auflaufform geben, Püree darauf verstreichen, mit Bergkäse bestreuen und bei 200 °C 15–20 Minuten goldbraun backen.",
+   "img": "img/linsen-shepherds-pie.jpg",
+   "credit": "„Vegan shepherd's pie at Red Lentil“ – madprime, CC BY-SA 2.0 (via Openverse/flickr)"
+  },
+  "spinat-quiche": {
+   "name": "Spinat-Ricotta-Quiche mit Dinkel-Vollkornboden",
+   "q": "spinach quiche",
+   "servings": "2 Personen (großzügig, Rest als Snack)",
+   "ingredients": [
+    "200 g Dinkel-Vollkornmehl",
+    "80 g kalte Butter",
+    "300 g frischer Blattspinat",
+    "250 g Ricotta",
+    "3 Eier",
+    "50 g Bergkäse (gerieben)",
+    "1 Zwiebel",
+    "1 Knoblauchzehe",
+    "1 Prise Muskat",
+    "Salz, Pfeffer"
+   ],
+   "steps": "Mehl, Butter, 1 Prise Salz und 4–5 EL kaltes Wasser rasch zu einem Teig kneten, in eine gefettete Tarteform (26 cm) drücken und 15 Minuten kühlen. Zwiebel und Knoblauch würfeln, kurz anschwitzen, Spinat darin zusammenfallen lassen und gut ausdrücken. Ricotta, Eier und Bergkäse verquirlen, mit Muskat, Salz und Pfeffer würzen und den Spinat unterheben. Füllung auf den Boden geben und bei 190 °C ca. 35 Minuten backen, bis sie gestockt und goldbraun ist.",
+   "img": "img/spinat-quiche.jpg",
+   "credit": "„Spinach Quiche“ – On the White Line, CC BY 2.0 (via Openverse/flickr)"
+  },
+  "miesmuscheln-tomate": {
+   "name": "Miesmuscheln im Weißwein-Tomaten-Sud mit weißen Bohnen & Vollkornbaguette",
+   "q": "steamed mussels",
+   "servings": "2 Personen",
+   "ingredients": [
+    "1,5 kg frische Miesmuscheln",
+    "2 Schalotten",
+    "3 Knoblauchzehen",
+    "1 Dose gehackte Tomaten (400 g)",
+    "1 Dose weiße Bohnen (240 g Abtropfgewicht)",
+    "150 ml trockener Weißwein",
+    "1 Bund Petersilie",
+    "1 Vollkornbaguette",
+    "100 g Feldsalat",
+    "2 EL Olivenöl",
+    "1 Prise Chiliflocken"
+   ],
+   "steps": "Muscheln gründlich waschen, Bärte entfernen und geöffnete Exemplare aussortieren. Schalotten und Knoblauch in 1 EL Olivenöl glasig dünsten, mit Weißwein ablöschen, Tomaten, Bohnen und Chili zugeben und 5 Minuten köcheln. Muscheln hineingeben, Deckel auflegen und 5–7 Minuten garen, bis sie sich geöffnet haben (geschlossene wegwerfen). Mit Petersilie bestreuen und mit aufgebackenem Baguette und Feldsalat mit Olivenöl-Zitronen-Dressing servieren.",
+   "img": "img/miesmuscheln-tomate.jpg",
+   "credit": "„Fresh steamed mussels with bread and white wine“ – L.C.Nøttaasen, CC BY 2.0 (via Openverse/flickr)"
+  },
+  "buddha-bowl-tempeh": {
+   "name": "Buddha-Bowl mit Tempeh, Edamame, Rotkohl, Avocado & Tahin-Dressing",
+   "q": "buddha bowl",
+   "servings": "2 Personen",
+   "ingredients": [
+    "120 g Vollkornreis",
+    "200 g Tempeh",
+    "150 g Edamame (TK, geschält)",
+    "200 g Rotkohl",
+    "1 Karotte",
+    "1 Avocado",
+    "2 EL Tahin",
+    "2 EL Sojasauce",
+    "½ Zitrone",
+    "1 EL Sesam",
+    "1 EL Rapsöl"
+   ],
+   "steps": "Reis nach Packungsangabe garen. Tempeh in Scheiben schneiden, in Rapsöl goldbraun braten und mit 1 EL Sojasauce ablöschen; Edamame 3 Minuten blanchieren. Rotkohl fein hobeln, Karotte raspeln und beides mit etwas Zitronensaft und Salz verkneten. Tahin mit restlicher Sojasauce, Zitronensaft und Wasser zu einem Dressing rühren. Alles mit Avocadoscheiben in Schalen anrichten und mit Sesam bestreuen.",
+   "img": "img/buddha-bowl-tempeh.jpg",
+   "credit": "„Receta de buddha bowl“ – Mumumío, CC BY 2.0 (via Openverse/flickr)"
+  },
+  "pilz-stroganoff": {
+   "name": "Pilz-Stroganoff mit Erbsen, Skyr & Vollkorn-Bandnudeln",
+   "q": "mushroom stroganoff",
+   "servings": "2 Personen",
+   "ingredients": [
+    "400 g braune Champignons",
+    "1 Zwiebel",
+    "1 Knoblauchzehe",
+    "200 g Vollkorn-Bandnudeln",
+    "150 g Erbsen (TK)",
+    "150 g Skyr",
+    "200 ml Gemüsebrühe",
+    "1 TL Senf",
+    "1 TL Paprikapulver (edelsüß)",
+    "1 EL Olivenöl",
+    "½ Bund Petersilie",
+    "Salz, Pfeffer"
+   ],
+   "steps": "Bandnudeln in Salzwasser bissfest kochen. Pilze in Scheiben schneiden und in Olivenöl scharf anbraten, Zwiebel und Knoblauch zugeben und glasig dünsten, Paprikapulver kurz mitrösten. Mit Brühe ablöschen, Senf und Erbsen einrühren und 5 Minuten köcheln. Pfanne vom Herd nehmen, Skyr unterrühren (nicht mehr kochen), abschmecken und mit Nudeln und Petersilie servieren.",
+   "img": "img/pilz-stroganoff.jpg",
+   "credit": "„Mushroom stroganoff“ – chordmonkey, CC BY 2.0 (via Openverse/flickr)"
+  },
+  "chana-masala": {
+   "name": "Chana Masala mit Spinat & Vollkornreis",
+   "q": "chana masala",
+   "servings": "4 Portionen (Meal Prep für Mo–Do mittags der Folgewoche)",
+   "ingredients": [
+    "2 Dosen Kichererbsen (à 240 g Abtropfgewicht)",
+    "250 g Vollkornreis",
+    "2 Zwiebeln",
+    "3 Knoblauchzehen",
+    "1 Stück Ingwer (ca. 3 cm)",
+    "2 Dosen gehackte Tomaten (à 400 g)",
+    "200 g Blattspinat",
+    "2 TL Garam Masala",
+    "1 TL Kurkuma",
+    "1 TL Kreuzkümmel",
+    "2 EL Rapsöl",
+    "200 g Naturjoghurt (zum Servieren)",
+    "½ Bund Koriander",
+    "Salz"
+   ],
+   "steps": "Zwiebeln, Knoblauch und Ingwer fein hacken und in Rapsöl 8 Minuten goldbraun braten, Gewürze 1 Minute mitrösten. Tomaten und abgespülte Kichererbsen zugeben und 20 Minuten sämig einköcheln, dann den Spinat unterheben und abschmecken. Reis nach Packungsangabe garen. Getrennt in 4 Dosen portionieren (hält 4 Tage im Kühlschrank) und beim Servieren mit Joghurt und Koriander toppen.",
+   "img": "img/chana-masala.jpg",
+   "credit": "„Chana Masala“ – goblinbox_(queen_of_ad_hoc_bento), CC BY 2.0 (via Openverse/flickr)"
+  },
+  "mujaddara": {
+   "name": "Mujaddara – Linsen-Reis mit Röstzwiebeln, Mandeln & Joghurt-Gurke",
+   "q": "mujaddara",
+   "servings": "4 Portionen (Meal Prep für Mo–Do mittags der Folgewoche)",
+   "ingredients": [
+    "250 g braune Berglinsen",
+    "200 g Vollkorn-Basmatireis",
+    "3 Zwiebeln",
+    "3 EL Olivenöl",
+    "2 TL Kreuzkümmel",
+    "1 TL Koriander (gemahlen)",
+    "40 g Mandelblättchen",
+    "300 g griechischer Joghurt (zum Servieren)",
+    "1 Gurke",
+    "½ Zitrone",
+    "½ Bund Petersilie",
+    "Salz, Pfeffer"
+   ],
+   "steps": "Linsen in reichlich Wasser 15 Minuten vorkochen und abgießen. Zwiebeln in Ringe schneiden und in Olivenöl bei mittlerer Hitze 20 Minuten dunkelgoldbraun rösten, die Hälfte beiseitelegen. Gewürze und Reis zu den übrigen Zwiebeln geben, Linsen und 550 ml Wasser zufügen, salzen und zugedeckt ca. 25 Minuten garen. Mandeln trocken rösten; Gurke würfeln und mit Joghurt, Zitronensaft und Salz mischen. In 4 Dosen portionieren, Röstzwiebeln, Mandeln und Petersilie getrennt aufbewahren und beim Essen darübergeben.",
+   "img": "img/mujaddara.jpg",
+   "credit": "„Mujadara“ – goforchris, CC BY-ND 2.0 (via Openverse/flickr)"
+  }
+ },
+ "shopping": [
+  {
+   "cat": "Obst & Gemüse",
+   "items": [
+    {
+     "name": "Grünkohl (gezupft)",
+     "qty": "250 g"
+    },
+    {
+     "name": "Knoblauch",
+     "qty": "1 Knolle (ca. 11 Zehen)"
+    },
+    {
+     "name": "Zitronen",
+     "qty": "3 Stück"
+    },
+    {
+     "name": "Kartoffeln (festkochend)",
+     "qty": "500 g"
+    },
+    {
+     "name": "Brokkoli",
+     "qty": "1 Stück"
+    },
+    {
+     "name": "Schnittlauch",
+     "qty": "1 Bund"
+    },
+    {
+     "name": "Mungobohnensprossen",
+     "qty": "150 g"
+    },
+    {
+     "name": "Karotten",
+     "qty": "6 Stück"
+    },
+    {
+     "name": "Frühlingszwiebeln",
+     "qty": "1 Bund"
+    },
+    {
+     "name": "Limetten",
+     "qty": "1 Stück"
+    },
+    {
+     "name": "Koriander",
+     "qty": "1 Bund"
+    },
+    {
+     "name": "Gurken",
+     "qty": "2 Stück"
+    },
+    {
+     "name": "Tomaten",
+     "qty": "2 Stück"
+    },
+    {
+     "name": "Rote Zwiebeln",
+     "qty": "1 Stück"
+    },
+    {
+     "name": "Zwiebeln",
+     "qty": "9 Stück"
+    },
+    {
+     "name": "Staudensellerie",
+     "qty": "6 Stangen"
+    },
+    {
+     "name": "Zucchini",
+     "qty": "1 Stück"
+    },
+    {
+     "name": "Erbsen (TK)",
+     "qty": "250 g"
+    },
+    {
+     "name": "Süßkartoffeln",
+     "qty": "600 g"
+    },
+    {
+     "name": "Blattspinat",
+     "qty": "500 g"
+    },
+    {
+     "name": "Schalotten",
+     "qty": "2 Stück"
+    },
+    {
+     "name": "Petersilie",
+     "qty": "2 Bund"
+    },
+    {
+     "name": "Feldsalat",
+     "qty": "100 g"
+    },
+    {
+     "name": "Edamame (TK, geschält)",
+     "qty": "150 g"
+    },
+    {
+     "name": "Rotkohl",
+     "qty": "1 kleiner Kopf (ca. 200 g benötigt)"
+    },
+    {
+     "name": "Avocado",
+     "qty": "1 Stück"
+    },
+    {
+     "name": "Champignons (braun)",
+     "qty": "400 g"
+    },
+    {
+     "name": "Ingwer",
+     "qty": "1 Stück (ca. 3 cm)"
+    }
+   ]
+  },
+  {
+   "cat": "Milchprodukte",
+   "items": [
+    {
+     "name": "Parmesan",
+     "qty": "60 g"
+    },
+    {
+     "name": "Magerquark",
+     "qty": "250 g"
+    },
+    {
+     "name": "Eier",
+     "qty": "5 Stück"
+    },
+    {
+     "name": "Griechischer Joghurt",
+     "qty": "500 g"
+    },
+    {
+     "name": "Milch",
+     "qty": "50 ml"
+    },
+    {
+     "name": "Bergkäse",
+     "qty": "90 g"
+    },
+    {
+     "name": "Butter",
+     "qty": "80 g"
+    },
+    {
+     "name": "Ricotta",
+     "qty": "250 g"
+    },
+    {
+     "name": "Skyr",
+     "qty": "150 g"
+    },
+    {
+     "name": "Naturjoghurt",
+     "qty": "200 g"
+    }
+   ]
+  },
+  {
+   "cat": "Trockenwaren & Grundnahrungsmittel",
+   "items": [
+    {
+     "name": "Vollkornspaghetti",
+     "qty": "200 g"
+    },
+    {
+     "name": "Weiße Bohnen (Dose, 240 g Abtropfgewicht)",
+     "qty": "2 Dosen"
+    },
+    {
+     "name": "Getrocknete Tomaten (in Öl)",
+     "qty": "40 g"
+    },
+    {
+     "name": "Walnüsse",
+     "qty": "40 g"
+    },
+    {
+     "name": "Vollkorn-Reisnudeln (breit)",
+     "qty": "150 g"
+    },
+    {
+     "name": "Naturtofu (fest)",
+     "qty": "200 g"
+    },
+    {
+     "name": "Erdnüsse (geröstet, ungesalzen)",
+     "qty": "30 g"
+    },
+    {
+     "name": "Bulgur (Vollkorn)",
+     "qty": "120 g"
+    },
+    {
+     "name": "Gehackte Tomaten (Dose, 400 g)",
+     "qty": "4 Dosen"
+    },
+    {
+     "name": "Borlotti-Bohnen (Dose, 240 g Abtropfgewicht)",
+     "qty": "1 Dose"
+    },
+    {
+     "name": "Vollkorn-Suppennudeln",
+     "qty": "80 g"
+    },
+    {
+     "name": "Gemüsebrühe",
+     "qty": "ca. 1,35 l"
+    },
+    {
+     "name": "Berglinsen (braun)",
+     "qty": "400 g"
+    },
+    {
+     "name": "Tomatenmark",
+     "qty": "1 EL"
+    },
+    {
+     "name": "Dinkel-Vollkornmehl",
+     "qty": "200 g"
+    },
+    {
+     "name": "Vollkornbaguette",
+     "qty": "1 Stück"
+    },
+    {
+     "name": "Vollkornreis",
+     "qty": "370 g"
+    },
+    {
+     "name": "Tempeh",
+     "qty": "200 g"
+    },
+    {
+     "name": "Tahin",
+     "qty": "2 EL"
+    },
+    {
+     "name": "Sesam",
+     "qty": "1 EL"
+    },
+    {
+     "name": "Vollkorn-Bandnudeln",
+     "qty": "200 g"
+    },
+    {
+     "name": "Kichererbsen (Dose, 240 g Abtropfgewicht)",
+     "qty": "2 Dosen"
+    },
+    {
+     "name": "Vollkorn-Basmatireis",
+     "qty": "200 g"
+    },
+    {
+     "name": "Mandelblättchen",
+     "qty": "40 g"
+    }
+   ]
+  },
+  {
+   "cat": "Fleisch & Fisch",
+   "items": [
+    {
+     "name": "Lachsfilets",
+     "qty": "2 Stück (ca. 250 g)"
+    },
+    {
+     "name": "Hähnchenbrust",
+     "qty": "300 g"
+    },
+    {
+     "name": "Miesmuscheln (frisch)",
+     "qty": "1,5 kg"
+    }
+   ]
+  },
+  {
+   "cat": "Sonstiges",
+   "items": [
+    {
+     "name": "Olivenöl",
+     "qty": "ca. 15 EL"
+    },
+    {
+     "name": "Chiliflocken",
+     "qty": "2 Prisen"
+    },
+    {
+     "name": "Sojasauce",
+     "qty": "4 EL"
+    },
+    {
+     "name": "Ahornsirup",
+     "qty": "1 TL"
+    },
+    {
+     "name": "Rapsöl",
+     "qty": "4 EL"
+    },
+    {
+     "name": "Oregano",
+     "qty": "1 TL"
+    },
+    {
+     "name": "Holzspieße",
+     "qty": "4 Stück"
+    },
+    {
+     "name": "Italienische Kräuter",
+     "qty": "1 TL"
+    },
+    {
+     "name": "Thymian (getrocknet)",
+     "qty": "1 TL"
+    },
+    {
+     "name": "Muskatnuss",
+     "qty": "1 Prise"
+    },
+    {
+     "name": "Weißwein (trocken)",
+     "qty": "150 ml"
+    },
+    {
+     "name": "Senf",
+     "qty": "1 TL"
+    },
+    {
+     "name": "Paprikapulver (edelsüß)",
+     "qty": "1 TL"
+    },
+    {
+     "name": "Garam Masala",
+     "qty": "2 TL"
+    },
+    {
+     "name": "Kurkuma",
+     "qty": "1 TL"
+    },
+    {
+     "name": "Kreuzkümmel",
+     "qty": "3 TL"
+    },
+    {
+     "name": "Koriander (gemahlen)",
+     "qty": "1 TL"
+    }
+   ]
+  }
+ ]
+}
